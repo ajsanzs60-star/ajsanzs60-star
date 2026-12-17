@@ -4,7 +4,7 @@ Biomedical engineer (Universidad Autónoma de Madrid, 2026). I like building dev
 
 ## Projects
 
-**[ecg-portatil](https://github.com/ajsanzs60-star/ecg-portatil)**: portable 8-lead ECG prototype. ADS1294 and ESP32-S3 on a hand-soldered board, Bluetooth LE streaming and a live viewer on the PC. No samples lost in 68 sessions.
+**[ecg-portatil](https://github.com/ajsanzs60-star/ecg-portatil)**: portable 8-lead ECG prototype. ADS1294 and ESP32-S3 on a hand-soldered board, Bluetooth LE streaming and a live viewer on the PC. No samples lost in 68 sessions. [Video](https://youtube.com/shorts/gkfhzFasnaM)
 
 **[bio-studio](https://github.com/ajsanzs60-star/bio-studio)**: visual G-code generator for 3D bioprinting in a single HTML file. 2D editor, SVG import, 3D simulation of the deposition and a safety check before download. [Live demo](https://ajsanzs60-star.github.io/bio-studio/) · [Video](https://youtu.be/q2NQvW5x0Wo)
 
